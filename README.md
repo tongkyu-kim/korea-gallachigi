@@ -34,14 +34,6 @@ python code/1_clean.py        # then 2 to 6, in order
 
 Results are written to `results/` as CSV files. Set `BIGKINDS_DIR` to read the monthly files from another folder.
 
-## Limits
-
-- The word lists were put together with an AI agent, and no human has validated them. The same goes for the rules that identify speakers.
-- The analysis was exploratory. The rules were set before counting where possible, but several checks and changes came after seeing results.
-- Naming a group is not the same as attacking or supporting it.
-- Only what newspapers printed can be seen, not everything politicians said.
-- Results repeat closely but not exactly. Word vectors differ a little from run to run (step 5), and the order of quotations from the same day affects how a few are matched (step 6).
-
 ## Cite
 
 Kim, T. (2026). *korea-gallachigi: Methods for counting group conflict and political attacks in Korean news* [Computer software]. GitHub. https://github.com/tongkyu-kim/korea-gallachigi
