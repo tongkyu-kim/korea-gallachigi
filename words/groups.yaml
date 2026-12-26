@@ -1,0 +1,82 @@
+# Words that name a social group. `conflict` names the divide itself. `not` lists look-alikes to skip (regular expressions).
+# A space in a term also matches no space. Some terms are slurs; they are here so that they can be counted.
+gender:
+  groups:
+    men: [남성, 남자, 이대남]
+    women: [여성, 여자, 이대녀]
+    feminists: [여성운동, 여성계, 여권신장, 페미니즘, 페미니스트, 페미]
+  conflict: [남녀 갈등, 성차별, 남녀차별, 성대결, 젠더 갈등, 성별 갈등, 역차별]
+  not: [여성복, 남성복, '여자부(?!터)', '남자부(?!터)', '[참기]여자', 상여자, 상남자, 강남성, 하남성, 호남성, 경남성, 혼성대결, 성대결절, 여자대표팀, 남자대표팀, 여자배구, 남자배구, 여자농구, 남자농구, 여자축구, 남자축구, 여자골프, 남자골프,
+    여자대학, 여자고등학교, 여자중학교]
+generation:
+  groups:
+    young: [청년, 젊은층, 젊은이, 신세대, MZ세대, Z세대, 밀레니얼, 88만원 세대]
+    middle: [중장년, 기성세대, 386세대, 486세대, 586 세대, 86세대, 운동권 세대]
+    old: [노인, 노년층, 고령층, 어르신]
+  conflict: [세대 갈등, 세대 차이, 세대 간 갈등, 세대전쟁]
+  not: [청년회의소, 청년회, 노인회관]
+region:
+  groups:
+    yeongnam: [영남, 경상도, 대구경북, 대구·경북, 부산경남, 부산·경남, TK, PK]
+    honam: [호남, 전라도, 광주전남, 광주·전남]
+  conflict: [지역감정, 지역 갈등, 지역주의, 영호남, 영·호남, 지역차별]
+  not: ['[김조장문박이손]영남', '영남대(?!표|망)', 영남제분, 영남알프스, 문호남, '호남선(?!대)', 호남고속, 호남석유, '호남대(?!표|망|통)', 호남정유, PK전, PK골, 'PK를 ']
+center_periphery:
+  groups:
+    capital: [수도권, 서울 사람]
+    periphery: [비수도권, 지방민, 지방 사람, 지방 소멸]
+  conflict: [수도권 집중, 지역 격차, 지역 불균형, 지방 홀대, 서울공화국]
+  not: []
+class:
+  groups:
+    rich: [부유층, 부자들, 상류층, 재벌, 가진 자, 금수저, 강남좌파]
+    poor: [서민, 빈곤층, 저소득층, 못 가진 자, 흙수저]
+    middle: [중산층]
+  conflict: [빈부 격차, 계층 갈등, 계급 갈등, 위화감, 소득 양극화, 사회 양극화, 사회적 양극화, 부의 양극화, 수저계급]
+  not: [서민수, '서민정(?!책)']
+ideology:
+  groups:
+    left: [진보 진영, 진보세력, 좌파, 좌익, 친북, 종북, 좌빨, 친문, 개딸]
+    right: [보수 진영, 보수세력, 우파, 우익, 수구 세력, 수구 보수, 수구언론, 극우, 토착왜구, 태극기부대, 틀딱]
+  conflict: [이념 갈등, 색깔론, 보혁, 남남 갈등, 이념 대립, 진영 논리, 진영 갈등]
+  not: [류우익, 스우파, 스트릿 우먼]
+nationality:
+  groups:
+    foreigners: [외국인 노동자, 외국인 근로자, 불법체류자, 이주노동자, 이주민, 다문화가정, 다문화가족, 결혼이주여성, 난민]
+    chinese: [조선족, 중국인, 중국 동포, 짱깨]
+    north_korean_migrants: [탈북자, 귀순자, 탈북민, 새터민, 북한이탈주민]
+  conflict: [인종차별, 외국인 차별, 외국인 혐오, 제노포비아, 혐중, 반중 정서]
+  not: [난민수용소, 피난민, 전세난민, 고용난민, 전세 난민]
+labor:
+  groups:
+    workers: [비정규직, 정규직, 노동자, 귀족노조]
+    employers: [사용자측, 경영계]
+  conflict: [노사 갈등, 노노 갈등]
+  not: []
+housing:
+  groups:
+    owners: [집주인, 다주택자, 건물주, 갭투기]
+    tenants: [세입자, 무주택자, 벼락거지]
+  conflict: []
+  not: []
+disability:
+  groups:
+    disabled: [장애인]
+  conflict: [장애인 차별, 장애인 이동권, 전장연, 전국장애인차별철폐연대]
+  not: [장애인올림픽, 장애인체전, '전장연[구결]']
+sexuality:
+  groups:
+    sexual_minority: [동성애자, 동성애, 성소수자, 퀴어, 트랜스젠더]
+  conflict: [동성애 혐오, 성소수자 혐오]
+  not: []
+religion:
+  groups:
+    believers: [개신교, 불교계, 이슬람, 신천지]
+  conflict: [종교 갈등, 종교편향, 종교차별]
+  not: []
+military:
+  groups:
+    veterans: [군필, 제대군인]
+    exempt: [미필, 병역기피자]
+  conflict: [군 가산점]
+  not: [미필적, 준공검사 미필]

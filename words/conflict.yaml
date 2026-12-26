@@ -1,0 +1,22 @@
+# Words for conflict, hostility or discrimination. Some are slurs; they are here so that they can be counted.
+conflict:
+  terms: [갈등, 대립, 대결, 충돌, 반목, 분열]
+  not: [정신분열, 핵분열, 세포분열, 추돌]
+blame:
+  terms: [때문에 나라가, 책임은, 주범, 원흉, 망친, 망쳤]
+  not: []
+zero_sum:
+  terms: [역차별, 빼앗, 뺏긴, 특혜, 밥그릇, 희생양, 독식, 무임승차]
+  not: []
+exclusion:
+  terms: [추방, 몰아내, 쫓아내, 나가라, 배제, 퇴출, 돌아가라]
+  not: []
+hostility:
+  terms: [혐오, 비하하, 비하한, 비하 발언, 비하 논란, 비하 표현, 막말, 망언, 김치녀, 된장녀, 한남충, 맘충, 틀딱, 짱깨, 좌빨, 수구꼴통, 토착왜구]
+  not: []
+discrimination:
+  terms: [차별]
+  not: [무차별, 차별화, 차별점, 차별성]
+bias_crime:
+  terms: [혐오 범죄, 증오 범죄, 묻지마 범죄, 묻지마 살인]
+  not: []
